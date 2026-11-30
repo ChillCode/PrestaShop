@@ -31,3 +31,4 @@ doctrine:
       string_functions:
         regexp: DoctrineExtensions\Query\Mysql\Regexp
         binary: DoctrineExtensions\Query\Mysql\Binary
+    proxy_dir: "%kernel.cache_dir%/doctrine/orm/Proxies"
